@@ -1,0 +1,149 @@
+Question 1: What is the first step before building a machine learning model?
+Answer 1: Understand the problem, define the objective, and identify the right metrics for evaluation.
+
+Question 2: How important is data cleaning in ML?
+Answer 2: Extremely important. Clean data improves model performance and reduces the chance of misleading results.
+
+Question 3: Should I normalize or standardize my data?
+Answer 3: Yes, especially for models sensitive to feature scales like SVMs, KNN, and neural networks.
+
+Question 4: When should I use feature engineering?
+Answer 4: Always consider it. Well-crafted features often yield better results than complex models.
+
+Question 5: How to handle missing values?
+Answer 5: Use imputation techniques like mean/median imputation, or model-based imputation depending on the context.
+
+Question 6: Should I balance my dataset for classification tasks?
+Answer 6: Yes, especially if the classes are imbalanced. Techniques include resampling, SMOTE, and class-weighting.
+
+Question 7: How do I select features for my model?
+Answer 7: Use domain knowledge, correlation analysis, or techniques like Recursive Feature Elimination or SHAP values.
+
+Question 8: Is it good to use all features available?
+Answer 8: Not always. Irrelevant or redundant features can reduce performance and increase overfitting.
+
+Question 9: How do I avoid overfitting?
+Answer 9: Use techniques like cross-validation, regularization, pruning (for trees), and dropout (for neural nets).
+
+Question 10: Why is cross-validation important?
+Answer 10: It provides a more reliable estimate of model performance by reducing bias from a single train-test split.
+
+Question 11: What's a good train-test split ratio?
+Answer 11: Common ratios are 80/20 or 70/30, but use cross-validation for more robust evaluation.
+
+Question 12: Should I tune hyperparameters?
+Answer 12: Yes. Use grid search, random search, or Bayesian optimization to improve model performance.
+
+Question 13: What's the difference between training and validation sets?
+Answer 13: Training set trains the model, validation set tunes hyperparameters, and test set evaluates final performance.
+
+Question 14: How do I know if my model is underfitting?
+Answer 14: It performs poorly on both training and test sets, indicating it hasn't learned patterns well.
+
+Question 15: What are signs of overfitting?
+Answer 15: High accuracy on training data but poor generalization to test or validation data.
+
+Question 16: Is ensemble modeling useful?
+Answer 16: Yes. Ensembles like Random Forests or Gradient Boosting often outperform individual models.
+
+Question 17: When should I use deep learning?
+Answer 17: Use it when you have large datasets, complex patterns, or tasks like image and text processing.
+
+Question 18: What is data leakage and how to avoid it?
+Answer 18: Data leakage is using future or target-related information during training. Avoid by carefully splitting and preprocessing.
+
+Question 19: How do I measure model performance?
+Answer 19: Choose appropriate metrics: accuracy, precision, recall, F1, ROC-AUC for classification; RMSE, MAE for regression.
+
+Question 20: Why is model interpretability important?
+Answer 20: It builds trust, helps debug, and ensures compliance—especially important in high-stakes domains like healthcare.
+
+Question 21: What's the difference between supervised and unsupervised learning?
+Answer 21: Supervised learning uses labeled data to predict outcomes, while unsupervised learning finds patterns in unlabeled data.
+
+Question 22: When should I use classification vs regression?
+Answer 22: Use classification for categorical outcomes (yes/no, categories) and regression for continuous numerical predictions.
+
+Question 23: How do I choose the right algorithm for my problem?
+Answer 23: Consider your data size, problem type, interpretability needs, and computational resources. Start simple and iterate.
+
+Question 24: What is bias-variance tradeoff?
+Answer 24: The balance between model complexity and generalization. High bias = underfitting, high variance = overfitting.
+
+Question 25: How do I handle categorical variables?
+Answer 25: Use encoding techniques like one-hot encoding, label encoding, or target encoding depending on the variable type.
+
+Question 26: What is feature scaling and why is it important?
+Answer 26: Feature scaling normalizes feature ranges to prevent some features from dominating others in distance-based algorithms.
+
+Question 27: How do I validate my model's performance?
+Answer 27: Use multiple validation techniques: holdout validation, k-fold cross-validation, and time series validation for temporal data.
+
+Question 28: What is the curse of dimensionality?
+Answer 28: As features increase, data becomes sparse, making it harder to find meaningful patterns and increasing overfitting risk.
+
+Question 29: How do I handle imbalanced datasets?
+Answer 29: Use techniques like SMOTE, undersampling, oversampling, or cost-sensitive learning to balance class representation.
+
+Question 30: What is transfer learning?
+Answer 30: Using pre-trained models on new tasks, especially useful in deep learning when you have limited data.
+
+Question 31: How do I choose between different ML algorithms?
+Answer 31: Consider data size, interpretability needs, training time, and problem complexity. Start with simple algorithms first.
+
+Question 32: What is the difference between precision and recall?
+Answer 32: Precision measures accuracy of positive predictions, while recall measures the ability to find all positive instances.
+
+Question 33: How do I handle outliers in my data?
+Answer 33: Analyze outliers first—they might be errors or important patterns. Use techniques like IQR, Z-score, or domain knowledge.
+
+Question 34: What is cross-validation and why use it?
+Answer 34: Cross-validation splits data into multiple folds for training/testing, providing more robust performance estimates.
+
+Question 35: How do I know when to stop training my model?
+Answer 35: Stop when validation performance plateaus or starts degrading, indicating overfitting or convergence.
+
+Question 36: What is the difference between batch and online learning?
+Answer 36: Batch learning trains on entire dataset at once, while online learning updates the model incrementally with new data.
+
+Question 37: How do I handle text data in machine learning?
+Answer 37: Use text preprocessing, tokenization, and vectorization techniques like TF-IDF, word embeddings, or BERT.
+
+Question 38: What is the difference between correlation and causation?
+Answer 38: Correlation shows statistical relationship, but causation implies one variable directly influences another.
+
+Question 39: How do I choose the right evaluation metric?
+Answer 39: Select metrics based on your business objective: accuracy for balanced classes, F1 for imbalanced, AUC for ranking.
+
+Question 40: What is the difference between machine learning and deep learning?
+Answer 40: Deep learning is a subset of ML using neural networks with multiple layers to learn complex patterns automatically.
+
+Question 41: How do I handle time series data?
+Answer 41: Consider temporal dependencies, use appropriate validation (time-based splits), and consider seasonality and trends.
+
+Question 42: What is the difference between parametric and non-parametric models?
+Answer 42: Parametric models assume data distribution (like linear regression), while non-parametric models don't (like decision trees).
+
+Question 43: How do I prevent data leakage in my model?
+Answer 43: Ensure no future information is used during training, properly split data, and avoid target encoding before splitting.
+
+Question 44: What is the difference between bagging and boosting?
+Answer 44: Bagging trains models in parallel and averages predictions, while boosting trains models sequentially to correct errors.
+
+Question 45: How do I handle missing data in time series?
+Answer 45: Use forward fill, backward fill, interpolation, or model-based imputation while preserving temporal relationships.
+
+Question 46: What is the difference between L1 and L2 regularization?
+Answer 46: L1 (Lasso) can zero out features for feature selection, while L2 (Ridge) shrinks coefficients but keeps all features.
+
+Question 47: How do I choose the right number of clusters in clustering?
+Answer 47: Use methods like elbow method, silhouette analysis, or gap statistic to determine optimal cluster count.
+
+Question 48: What is the difference between batch gradient descent and stochastic gradient descent?
+Answer 48: Batch GD uses entire dataset for each update, while SGD uses single samples, making it faster but noisier.
+
+Question 49: How do I handle multicollinearity in my features?
+Answer 49: Remove highly correlated features, use regularization, or apply dimensionality reduction techniques like PCA.
+
+Question 50: What is the difference between precision and accuracy?
+Answer 50: Accuracy measures overall correctness, while precision measures correctness of positive predictions specifically.
